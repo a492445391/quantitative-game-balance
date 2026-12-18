@@ -1,5 +1,7 @@
 # quantitative-game-balance
 
+[中文](./README.md) | [English](./README.en.md)
+
 > 一套面向 AI Coding Agent（Antigravity / Claude Code / Codex / Cursor 等）的**四维量化游戏数值与敌人机制设计技能（Agent Skill）**。
 
 告别“拍脑袋调数值”，通过四大工程模型把游戏数值规划做成**可计算、可复现、万局自动体检**的数据驱动闭环：
@@ -15,10 +17,15 @@
 
 ```text
 quantitative-game-balance/
-├── SKILL.md                               # 主技能执行 SOP 与交付验收清单
+├── SKILL.md                               # 主技能执行 SOP（中文版）
 ├── references/
-│   └── four_pillars_formulas.md           # 四大模型数学公式与跨游戏品类换算手册
-├── README.md                              # 项目介绍与安装指南
+│   └── four_pillars_formulas.md           # 四大模型数学公式与跨游戏品类换算手册（中文版）
+├── en/
+│   ├── SKILL.md                           # 独立英文版主技能 SOP（English Edition）
+│   └── references/
+│       └── four_pillars_formulas.md       # 四大模型数学公式与跨游戏品类换算手册（English Edition）
+├── README.md                              # 中文项目介绍与安装指南
+├── README.en.md                           # 英文项目介绍与安装指南
 └── LICENSE                                # MIT 开源协议
 ```
 
